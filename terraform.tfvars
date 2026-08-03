@@ -10,4 +10,9 @@ rgs = {
     name     = "pihu2"
     location = "centralindia"
   }
+  rg3 = {
+
+    name     = "pihu3"
+    location = "centralindia"
+  }
 }
